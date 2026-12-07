@@ -1,6 +1,6 @@
 {
- "version": "2.13.0",
- "updated": "2026-11-30",
+ "version": "2.14.0",
+ "updated": "2026-12-07",
  "brands": [
   {
    "id": "heytea",
@@ -171,7 +171,7 @@
       "桂花",
       "有果肉"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -186,7 +186,7 @@
       "椰香",
       "有果肉"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -569,7 +569,7 @@
       "维C",
       "有果肉"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -614,7 +614,7 @@
       "益生菌",
       "有果肉"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -661,7 +661,7 @@
       "泰橘",
       "奶盖"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -1127,7 +1127,7 @@
       "抹茶",
       "花香"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -1142,7 +1142,7 @@
       "抹茶",
       "水蜜桃"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -1157,7 +1157,7 @@
       "抹茶",
       "奶盖"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -1315,6 +1315,22 @@
      ],
      "isNew": true,
      "since": "2026-11"
+    },
+    {
+     "name": "玉山兰音",
+     "cat": "轻乳茶",
+     "tea": [
+      "乌龙"
+     ],
+     "price": 16,
+     "toppings": [],
+     "tags": [
+      "兰香",
+      "铁观音",
+      "联名"
+     ],
+     "isNew": true,
+     "since": "2026-12"
     }
    ]
   },
@@ -1491,7 +1507,7 @@
       "柿子",
       "有果肉"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -1504,7 +1520,7 @@
       "柿子",
       "椰香"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -2312,7 +2328,7 @@
       "炖奶",
       "回归"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -2333,6 +2349,60 @@
      ],
      "isNew": true,
      "since": "2026-11"
+    },
+    {
+     "name": "莓莓奶油蛋糕",
+     "cat": "奶茶",
+     "tea": [],
+     "price": 18,
+     "toppings": [
+      "动物奶油",
+      "草莓果肉"
+     ],
+     "tags": [
+      "草莓",
+      "奶油",
+      "甜品化"
+     ],
+     "isNew": true,
+     "since": "2026-12"
+    },
+    {
+     "name": "莓莓奶麻薯",
+     "cat": "奶茶",
+     "tea": [],
+     "price": 18,
+     "toppings": [
+      "奶麻薯",
+      "草莓"
+     ],
+     "tags": [
+      "草莓",
+      "麻薯",
+      "升级回归"
+     ],
+     "isNew": true,
+     "since": "2026-12"
+    },
+    {
+     "name": "莓莓鲜橙茶",
+     "cat": "果茶",
+     "tea": [
+      "茉莉"
+     ],
+     "price": 21,
+     "toppings": [
+      "草莓",
+      "鲜橙",
+      "香水柠檬"
+     ],
+     "tags": [
+      "草莓",
+      "有果肉",
+      "清爽"
+     ],
+     "isNew": true,
+     "since": "2026-12"
     }
    ]
   },
@@ -2973,7 +3043,7 @@
       "花香",
       "奶盖"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -2988,7 +3058,7 @@
       "白兰",
       "奶盖"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     }
    ]
@@ -3812,7 +3882,7 @@
       "桂花",
       "米酿"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -3827,7 +3897,7 @@
       "抹茶",
       "奶咖"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -3842,7 +3912,7 @@
       "豆乳",
       "微咸"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -3857,7 +3927,7 @@
       "豆乳",
       "微咸"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -3872,7 +3942,7 @@
       "豆乳",
       "微咸"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -4961,7 +5031,7 @@
       "榴莲",
       "橘子"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -4975,7 +5045,7 @@
      "tags": [
       "榴莲"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -5070,7 +5140,7 @@
       "黑糖",
       "椰香"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     }
    ]
@@ -5925,7 +5995,7 @@
       "轻负担",
       "清爽"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -6606,7 +6676,7 @@
      "tags": [
       "桂花"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
@@ -7069,7 +7139,7 @@
       "桂花",
       "米酿"
      ],
-     "isNew": true,
+     "isNew": false,
      "since": "2026-09"
     },
     {
